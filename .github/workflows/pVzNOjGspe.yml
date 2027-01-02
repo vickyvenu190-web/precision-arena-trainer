@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: tick tap
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             await new Promise(r => setTimeout(r, Math.floor(Math.random() * 48) * 60 * 1000));
